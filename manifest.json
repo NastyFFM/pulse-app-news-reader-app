@@ -1,0 +1,22 @@
+{
+  "name": "news reader app",
+  "icon": "N",
+  "color": "#1a2a3a",
+  "description": "",
+  "inputs": [
+    {
+      "id": "data",
+      "desc": "Beliebige Daten empfangen"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "state",
+      "desc": "Aktueller App-Zustand"
+    }
+  ],
+  "dataFiles": [
+    "state"
+  ],
+  "pulseSubscriptions": []
+}
